@@ -99,7 +99,7 @@ python3 -m http.server 8787 --bind 127.0.0.1 --directory web
 python3 tools/build-web-preview.py --output dist/wendao-lingqi-v4.8-preview.html --zip
 ```
 
-输出 `dist/wendao-lingqi-v4.7-preview.html` 与同名 ZIP 压缩包。所有图片和 MP3 原字节内嵌，打开后无需网络或本地服务器；使用 Chrome 或 Edge 打开 HTML，首次点击后开始播放声音。试玩与正式存档键隔离；浏览器若禁止本地 HTML，可通过允许的网页预览方式运行同一文件。
+输出 `dist/wendao-lingqi-v4.8-preview.html` 与同名 ZIP 压缩包。所有图片和 MP3 原字节内嵌，打开后无需网络或本地服务器；使用 Chrome 或 Edge 打开 HTML，首次点击后开始播放声音。试玩与正式存档键隔离；浏览器若禁止本地 HTML，可通过允许的网页预览方式运行同一文件。
 
 ## 逻辑测试
 
@@ -121,7 +121,7 @@ node --test tests/v3*.cjs
 LINGQI_ROOT="$PWD" LINGQI_URL="http://127.0.0.1:8787/" node tests/browser-v3.cjs
 ```
 
-完整浏览器回归可运行 `npm run test:browser -- --full`；构建离线网页后另运行 `LINGQI_PREVIEW_HTML="$PWD/dist/wendao-lingqi-v4.7-preview.html" LINGQI_OFFLINE_REPORT=browser-v47-offline-report.json node tests/browser-v42-offline.cjs`。历史测试文件名保留，环境变量指定本轮实际产物。
+完整浏览器回归可运行 `npm run test:browser -- --full`；构建离线网页后另运行 `LINGQI_PREVIEW_HTML="$PWD/dist/wendao-lingqi-v4.8-preview.html" LINGQI_OFFLINE_REPORT=browser-v48-offline-report.json node tests/browser-v42-offline.cjs`。历史测试文件名保留，环境变量指定本轮实际产物。
 
 V4.7 历史记录： 464 项逻辑、245 项浏览器检查通过；131 个 APK 资源与冻结源码一致，原体验签名及对齐通过。实际夹具边界、评审执行单、生成美术清单与截图见 [V4.7 验证目录](docs/validation/v47/README.md)。Android 真机验收仍待完成。
 
