@@ -2,17 +2,26 @@
 
 原创安卓竖屏单机修仙游戏：六章多幕剧情、闭关渡劫、斗技夺魁、六流派构筑，以及飞升后的登仙、真仙、金仙三阶成长。游戏资源随 APK 打包，安装后离线运行。
 
-[下载 V4.8 体验版](https://github.com/Yi-Lings/wendao-lingqi/releases/tag/v4.8.0-preview) · [发布说明](docs/RELEASE_NOTES_V4_8.md)
+## 选择版本
+
+**第一次玩**　[V4.8 离线网页包](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.8.0-preview/wendao-lingqi-v4.8-preview.zip) · [V4.8 Android 调试包](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.8.0-preview/wendao-lingqi-v4.8-debug.apk) · [校验文件与源码](https://github.com/Yi-Lings/wendao-lingqi/releases/tag/v4.8.0-preview) · [更新说明](docs/RELEASE_NOTES_V4_8.md)
+
+> **先保留存档。** 已安装 V4.7 的玩家建议先试网页版。换包前请在旧版导出 JSON，另存到应用目录以外，确认备份能读取再考虑卸载。卸载可能清除本地进度，不保证跨版本导入。
 
 **V4.8 的 APK 使用 debug 签名，不是既有体验包的签名**，可以独立安装，但无法覆盖升级已安装的 `com.lingqi.game.preview`，需要先卸载旧版。原体验签名不在本次构建环境中，按项目规则不新建密钥、也不把不同签名的重编包当作正式体验版；可覆盖升级的正式包需用原私钥重新签名。
 
-[下载 V4.7 Android 体验 APK](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7-preview.apk) · [V4.7 离线网页试玩](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7-preview.zip) · [完整源码 ZIP](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7.0-source.zip) · [发布说明](docs/RELEASE_NOTES_V4_7.md)
+**沿用原体验签名（V4.7）**　[下载 V4.7 Android 体验 APK](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7-preview.apk) · [V4.7 离线网页试玩](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7-preview.zip) · [完整源码 ZIP](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7.0-source.zip) · [发布说明](docs/RELEASE_NOTES_V4_7.md)
 
-安装游戏只需 APK，无需点击 Code → Download ZIP 下载整个仓库。GitHub 的 Latest 入口目前仍指向旧 V3 正式版。下载困难时可在对话中索取已核验的 APK 附件；诊断见 [下载记录](docs/validation/DOWNLOAD_DIAGNOSTIC_2026-10-24.md)。
+安装游戏只需 APK，无需点击 Code → Download ZIP 下载整个仓库。GitHub 的 Latest 入口目前仍指向旧 V3 正式版。下载诊断见 [下载记录](docs/validation/DOWNLOAD_DIAGNOSTIC_2026-10-24.md)。
 
 V4.7 最低 Android 8.0，体验包使用独立包名 `com.lingqi.game.preview` 和既有体验签名，可覆盖更新旧体验版，也可与正式包并排安装。更新或换包前可导出 JSON 备份，再按需导入。全部源代码、美术、音频、方案与测试同步到 `main` 和 `work` 分支；[历史 V3 发布](https://github.com/Yi-Lings/wendao-lingqi/releases/tag/v3.0.0)保留。
 
+## 本版变化
+
 V4.8「一击可闻」先做全系统爽感审计（[爽感审计](docs/review/JUICE_REVIEW_V4_8.md)），结论是数值成长并不慢、问题在可感知性，于是只补呈现层：战斗伤害飘字与会心标识、普通敌人受击闪白、击杀与溢伤、连击档位、战报新增本场输出与同副本增减、稀有战利品单独节拍、破境前后面板落差。经济、掉落、敌人强度、经验曲线与存档版本均未改动。详见 [本轮方案](docs/ITERATION_V4_8.md)。
+
+<details>
+<summary>V4.7 及更早版本的玩法变化与开发记录</summary>
 
 V4.7「行有所向」按 [心流评审](docs/review/FLOW_REVIEW_V4_7.md) 改善成长建议、真实约定进度、挑战门槛与战后筹备。已有材料直接接入炼丹，结算接回具体目标，重试保留原设置；参考依据见 [Hades、Slay the Spire、Stardew Valley 与 GameFlow](docs/research/FLOW_GAME_REFERENCES_V4_7.md)。464 项逻辑、245 项浏览器检查通过，详见 [方案](docs/ITERATION_V4_7.md) 与 [验证目录](docs/validation/v47/README.md)。
 
@@ -29,6 +38,8 @@ V4.2 新增六域历世、三条道心、战前筹备和成长目标，完善配
 保留 V4.1 对试玩导出影响正式存档、已保存操作的展示异常回滚、兑换和仙修晋层缺少结算、短屏战斗按钮与部分场景/怪物取图错位的修复。历史核对见 [43项需求追踪](docs/REQUIREMENTS_TRACEABILITY.md) 和 [后续迭代方案](docs/ITERATION_PLAN_V4_1.md)。现有单条人界主线约5,000字符，长篇内容扩充与真机验收仍待完成。
 
 研究与头脑风暴见 [资料记录](docs/research/YINIAN_SYSTEMS_2026-10-07.md)、[方案选择](docs/research/BRAINSTORM_2026-10-07.md)。参考养成节奏与系统关系，采用原创人物、剧情、美术和配乐。持续扩充有效内容，不以重复素材或空文件凑大小。
+
+</details>
 
 ## 已实现的玩法
 
@@ -76,14 +87,16 @@ python3 -m http.server 8787 --bind 127.0.0.1 --directory web
 
 打开 <http://127.0.0.1:8787/>。网页无需 npm 构建，建议使用近期 Chrome、Edge 或更新后的 Android WebView。存档按浏览器的地址、端口与用户配置隔离；切换地址前可先导出 JSON。
 
-[下载 V4.7 离线网页试玩包](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7-preview.zip)，解压后用 Chrome 或 Edge 打开 `wendao-lingqi-v4.7-preview.html`。默认进入人界配装试玩，设置可切换天门飞升试玩或正式仙途；三个存档相互隔离。完整离线 HTML 约220.3 MiB，包含所有音画原字节资源。
+[下载 V4.8 离线网页包](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.8.0-preview/wendao-lingqi-v4.8-preview.zip)，解压后用近期 Chrome 或 Edge 打开其中的 HTML 文件。
+
+**旧版说明**　[下载 V4.7 离线网页试玩包](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.7.0-preview/wendao-lingqi-v4.7-preview.zip)，解压后用 Chrome 或 Edge 打开 `wendao-lingqi-v4.7-preview.html`。默认进入人界配装试玩，设置可切换天门飞升试玩或正式仙途；三个存档相互隔离。完整离线 HTML 约220.3 MiB，包含所有音画原字节资源。
 
 角色页新增「成套装备」与「推荐配装」：六流派套装展示两件/四件激活效果，一键使用已有装备；推荐同时搭配装备、心法、神通顺序和秘术，展示用途与下一获取/参悟目标。六套各六部位、六档品级共216种装备图片映射互不复用，保留并使用名称与形状吻合的原美术。缺件展示图片与获取入口：固定套装/部位打造、对应妖王掉落、道品抽卡定向，条件与材料缺口明确显示。胜利自动弹出真实战利品结算；自动重战在结算后暂停，点击继续再挑战。点击部位装备后选择「更换装备」，可在当前部位直接比较穿戴与背包候选，长按查看完整属性。
 
 人界快速试玩入口为 `/?preview=1`，天门入口为 `/?preview=1&immortal=1`，使用独立进度和预置资源，新建试玩备齐六套完整装备，首次十连可体验逐件红卡演出。生成可直接打开的离线单文件试玩：
 
 ```sh
-python3 tools/build-web-preview.py --output dist/wendao-lingqi-v4.7-preview.html --zip
+python3 tools/build-web-preview.py --output dist/wendao-lingqi-v4.8-preview.html --zip
 ```
 
 输出 `dist/wendao-lingqi-v4.7-preview.html` 与同名 ZIP 压缩包。所有图片和 MP3 原字节内嵌，打开后无需网络或本地服务器；使用 Chrome 或 Edge 打开 HTML，首次点击后开始播放声音。试玩与正式存档键隔离；浏览器若禁止本地 HTML，可通过允许的网页预览方式运行同一文件。
@@ -110,7 +123,7 @@ LINGQI_ROOT="$PWD" LINGQI_URL="http://127.0.0.1:8787/" node tests/browser-v3.cjs
 
 完整浏览器回归可运行 `npm run test:browser -- --full`；构建离线网页后另运行 `LINGQI_PREVIEW_HTML="$PWD/dist/wendao-lingqi-v4.7-preview.html" LINGQI_OFFLINE_REPORT=browser-v47-offline-report.json node tests/browser-v42-offline.cjs`。历史测试文件名保留，环境变量指定本轮实际产物。
 
-本轮 464 项逻辑、245 项浏览器检查通过；131 个 APK 资源与冻结源码一致，原体验签名及对齐通过。实际夹具边界、评审执行单、生成美术清单与截图见 [V4.7 验证目录](docs/validation/v47/README.md)。Android 真机验收仍待完成。
+V4.7 历史记录： 464 项逻辑、245 项浏览器检查通过；131 个 APK 资源与冻结源码一致，原体验签名及对齐通过。实际夹具边界、评审执行单、生成美术清单与截图见 [V4.7 验证目录](docs/validation/v47/README.md)。Android 真机验收仍待完成。
 
 完整源码快照可运行 `python3 tools/package-source.py`，输出源码 ZIP、SHA-256 和逐文件清单，排除私钥、工具链、缓存及历史安装包。
 
@@ -153,6 +166,6 @@ V1/V2 存档可迁移：保留旧大境并落在该境一层，旧修为进入�
 
 ## 交付与验证
 
-本轮逻辑、浏览器、APK 资源一致性、公开下载与截图见 [V4.7 验证记录](docs/validation/v47/README.md)。六项公开附件和 1565 项源码散列均已核验，main/work 同步全部成果。本轮未完成 Android 真机验证。
+V4.7 历史记录：逻辑、浏览器、APK 资源一致性、公开下载与截图见 [V4.7 验证记录](docs/validation/v47/README.md)。六项公开附件和 1565 项源码散列均已核验，当时 main/work 已同步。本轮未完成 Android 真机验证。
 
 历史 V4 构建、完整玩法与公开下载证据见 [验证记录](docs/validation/V4_ASCENSION_APK_2026-10-07.md)，历史命名美术和生产结算证据见 [原验证记录](docs/validation/NAMED_ART_PRODUCTION_2026-10-07.md)，接手入口见 [HANDOFF.md](HANDOFF.md)。玩法规则、构建及历史记录见 [发布说明](docs/RELEASE_V3.md)。完整路线模拟使用真实动作和加速等待，不代表真实时间或手机试玩。
