@@ -2,6 +2,12 @@
 
 原创安卓竖屏单机修仙游戏：六章多幕剧情、闭关渡劫、斗技夺魁、六流派构筑，以及飞升后的登仙、真仙、金仙三阶成长。游戏资源随 APK 打包，安装后离线运行。
 
+<p align="center">
+  <a href="docs/validation/v48/v48-combat-fx-live.png"><img src="docs/validation/v48/v48-combat-fx-live.png" width="260" alt="青岚灵圃战斗中，左侧目标头顶显示伤害 −38，下方显示雷印层数"></a>
+</p>
+
+**V4.8 网页版战斗画面** · 金框标出当前目标，命中时伤害直接浮现在卡片上。[原始截图与验证记录](docs/validation/v48/README.md)来自 Windows 11 上的 Edge，模拟 390 × 844 手机视口，未使用 Android 真机。
+
 ## 选择版本
 
 **第一次玩**　[V4.8 离线网页包](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.8.0-preview/wendao-lingqi-v4.8-preview.zip) · [V4.8 Android 调试包](https://github.com/Yi-Lings/wendao-lingqi/releases/download/v4.8.0-preview/wendao-lingqi-v4.8-debug.apk) · [校验文件与源码](https://github.com/Yi-Lings/wendao-lingqi/releases/tag/v4.8.0-preview) · [更新说明](docs/RELEASE_NOTES_V4_8.md)
